@@ -14,4 +14,15 @@ export default defineConfig({
     tailwindcss(),   // Scans your JSX for Tailwind classes and builds only the CSS you actually use
   ],
   root: 'src',
+  server: {
+    hmr: true,
+    watch: {
+      usePolling: true,
+      interval: 100,
+    },
+  },
+  optimizeDeps: {
+    exclude: ['@tailwindcss/vite'],
+    force: true,  // Avoid HMR cache issues with Tailwind v4
+  },
 });

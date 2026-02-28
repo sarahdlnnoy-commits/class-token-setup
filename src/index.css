@@ -36,6 +36,7 @@
   --color-cream-100: #f2f1ed;
   --color-cream-200: #e6e5e0;
   --color-cream-300: #D8D6CE;
+  --color-cream-400: #C9C7C0;
   --color-ink:       #26251e;
   --color-ink-50:    rgba(38, 37, 30, 0.5);
 
@@ -44,13 +45,14 @@
    * e.g. --color-surface → bg-surface, --color-text-primary → text-text-primary */
   --color-surface:        var(--color-cream-50);
   --color-card:           var(--color-cream-100);
+  --color-card-hover:     var(--color-cream-200);
   --color-text-primary:   var(--color-ink);
   --color-text-muted:     var(--color-ink-50);
   --color-text-secondary: var(--color-gray-500);
-  --color-action-primary:          var(--color-gray-900);
-  --color-action-primary-hover:    var(--color-gray-700);
-  --color-action-secondary:        var(--color-cream-200);
-  --color-action-secondary-hover:  var(--color-cream-300);
+  --color-action-primary:          var(--color-cream-200);
+  --color-action-primary-hover:    var(--color-cream-400);
+  --color-action-secondary:        var(--color-cream-400);
+  --color-action-secondary-hover:  var(--color-cream-200);
 
   /* ── Component — map to semantic tokens ──
    * These power specific UI elements.
